@@ -1,0 +1,19 @@
+{
+  "database_path": "trading_bot.db",
+  "scan_interval": 300,
+  "min_confidence": 0.7,
+  "max_position_size": 100,
+  "stop_loss_percent": 5,
+  "take_profit_percent": 10,
+  "auto_trade": false,
+  "testnet": true,
+  "bybit_api_key": "YOUR_BYBIT_API_KEY",
+  "bybit_api_secret": "YOUR_BYBIT_API_SECRET",
+  "nobitex_api_key": "YOUR_NOBITEX_API_KEY",
+  "nobitex_api_secret": "YOUR_NOBITEX_API_SECRET",
+  "nobitex_testnet": false,
+  "entry_percent": 0.0,
+  "stop_loss_percent_default": 2.0,
+  "take_profit_percent_default": 4.0
+}
+
